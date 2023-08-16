@@ -36,32 +36,33 @@ Revise la hoja 'Tickets' para verificar que el pedido se haya registrado correct
 
 # 3. Funcionalidades Detalladas
 
-## Hoja Caja:
+### Hoja Caja:
 
 Botones de acción que permiten al cajero tomar pedidos.
 Conexión directa con la hoja 'Tickets' para el registro automático de pedidos.
 
-## Hoja Tickets:
+### Hoja Tickets:
 
 Almacena automáticamente los pedidos realizados en la hoja 'Caja'.
 Los ingresos totales se reflejan automáticamente en la hoja 'Balance'.
 
-## Hoja Inventario:
+### Hoja Inventario:
 
 Gestiona el inventario en tiempo real.
 Las ventas realizadas en la hoja 'Tickets' ajustan automáticamente los niveles de inventario.
 
-## Hoja Balance:
+### Hoja Balance:
 
 Presenta un resumen financiero del negocio.
 Registra automáticamente los ingresos de la hoja 'Tickets' y los gastos de la hoja 'Lista de Compras'.
 
-## Hoja Lista de Compras:
+### Hoja Lista de Compras:
 
 Registro manual de los insumos adquiridos para el inventario.
 Actualización automática del inventario y reflejo de gastos en la hoja 'Balance'.
 
-4. Resolución de Problemas y Preguntas Frecuentes
+# 4. Resolución de Problemas y Preguntas Frecuentes
+
 Aquí puedes agregar preguntas y problemas comunes que los usuarios puedan encontrar y sus respectivas soluciones o respuestas. Por ejemplo:
 
 P: ¿Qué hago si el sistema no registra mi pedido?
